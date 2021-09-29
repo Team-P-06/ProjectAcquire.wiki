@@ -1,11 +1,11 @@
 # Charter
 ## Project Summary
 ## Team Roles
+**Alex** - UI designer, Testing, Requirements
+
 **Show** - Team Leader, Development, Git management
 
 **Tyler** - Design, Build, Deployment, Notetaker
-
-**Alex** - UI designer, Testing, Requirements
 
 ### Accountability methods
 ## Communication methods

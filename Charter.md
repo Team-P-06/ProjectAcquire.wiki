@@ -1,6 +1,10 @@
 # Charter
 ## Project Summary
+Project Acquire is a project to create the board game Acquire implementing all of its rules, game mechanics, and multiplayer support. 
 
+The goals of this project are to create a smooth experience for 2 or more players and have an intuitive working UI. 
+
+Some objectives for this project are to make good use of Object Orientated principles to easily expand upon and understand the underlying logic of the game. Other objectives include getting experience with working in groups, practicing design principles, and planning/implementing large projects.
 ## Team Roles
 **Alex** - UI designer, Testing, Requirements
 

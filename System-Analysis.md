@@ -70,7 +70,7 @@
 
 ### Player buys a stock
 |                             Current player                            |                       Responses from the system                               |   |
-|:---------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|---|
+|:---------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|
 |                                                                       | Queries if Current player has enough money to buy any stock, If not, end.     |   |
 | 1) Choose a business to buy stocks from and buy up to 3 total stocks. |                                                                               |   |
 |                                                                       | 2) Calculate the price of stock based on the number of tiles in the business. |   |
@@ -81,23 +81,23 @@
 _Note: If the current player. Does not have enough money to buy ANY shares of ANY company, or 2. Chooses to stop buying stop after buying one or two shares, this use case should terminate._ 
 ### Player sells stock when a merge occurs
 |                             Current player                             |                                                    Responses from the system                                                            |   |
-|:----------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|---|
+|:----------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
 | 1) Current player sells one or more stocks from a defunct corporation. |                                                                                                                                         |   |
-|                                                                        | 2) Calculate the price of the stock by the amount of tiles the company is made up of and multiply it by the number of stock to be sold. |   |
-|                                                                        | 3) Remove the stocks from the players account and add money to the players account.                                                     |   |
+|                                                                        | 2) Calculate the price of the stock by the amount of tiles the company is made up of and multiply it by the number of stock to be sold. |   
+|                                                                        | 3) Remove the stocks from the players account and add money to the players account.                                                     |   
 
 ### Player keeps stock when a merge occurs
-|                      Current player                      |                    Responses from the system                            |   |
-|:--------------------------------------------------------:|:-----------------------------------------------------------------------:|---|
-| 1) Current player keeps one or more stocks after a merge |                                                                         |   |
-|                                                          | 2) Keep the stocks in the players account and make the stocks worth $0. |   |
+|                      Current player                      |                    Responses from the system                            |   
+|:--------------------------------------------------------:|:-----------------------------------------------------------------------:|
+| 1) Current player keeps one or more stocks after a merge |                                                                         |   
+|                                                          | 2) Keep the stocks in the players account and make the stocks worth $0. |   
 
 ### Player exchanges stock when a merge occurs
 |                                          Current player                                         |                           Responses from the system                                   |   |
 |:-----------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|---|
 | 1) Current player exchanges one or stocks to the new company that is absorbing the smaller one. |                                                                                       |   |
-|                                                                                                 | 2) Remove the stocks of the defunct company from the current players account.         |   |
-|                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |   |
+|                                                                                                 | 2) Remove the stocks of the defunct company from the current players account.         |   
+|                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |   
 
 ## Use case Diagrams
 

@@ -1,0 +1,37 @@
+# System Analysis
+## Use case tables:
+### Starting the game
+|     Current player    |      Next player      |                                 Responses from the system                                |
+|:---------------------:|:---------------------:|:----------------------------------------------------------------------------------------:|
+| 1) Load into the game | 1) Load into the game |                                                                                          |
+|                       |                       | 2) Players gain a starting value of $6,000                                               |
+| 3) Draw a tile        |                       |                                                                                          |
+|                       | 4) Draw a tile        |                                                                                          |
+|                       |                       | 5) Determine who plays first by the person who drew the lowest number-letter combination |
+| 6) Draw 6 more tiles  |                       |                                                                                          |
+|                       |                       | 7) Save the 6 cards in players 1 “hand”                                                  |
+|                       | 8) Draw 6 more tiles  |                                                                                          |
+|                       |                       | 9) Save the 6 cards in players 2 “hand”                                                  |
+|                       |                       | 10) Player who drew the lowest number-letter combination starts the game                 |
+
+### Places a tile and doesn't create a business
+
+### Player creates a business on their turn
+
+### Places a tile but doesn't have money to buy a stock
+
+### Places a tile and merges two or more businesses
+
+### Places a tile between two permanent businesses
+
+### Player buys a stock
+
+### Player sells stock when a merge occurs
+
+### Player keeps stock when a merge occurs
+
+### Player exchanges stock when a merge occurs
+
+## Use case Diagrams
+
+## Acceptance Tests

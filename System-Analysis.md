@@ -61,25 +61,24 @@
 |                                                                               |                                                                              | 9) Go to buy, sell, or keep stock use case.                                                                                          |
 |                                                                               |                                                                              | 10) If there is another company to be absorbed, go to 2                                                                              |
 
+**_Note: If the current player. Does not have enough money to buy ANY shares of ANY company, or 2. Chooses to stop buying stop after buying one or two shares, this use case should terminate. _**
+
 ### Places a tile between two permanent businesses
-|                       Current player                      |                                    Responses from the system                                            |   |
-|:---------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------:|---|
-| 1) Places a tile between two or more permanent businesses |                                                                                                         |   |
-|                                                           | 2) Informs the user that that is a dead space and allow them to redraw a tile to replace the dead tile. |   |
-|                                                           | 3) Allow the player to place another tile.                                                              |   |
+|                       Current player                      |                                    Responses from the system                                            |
+|:---------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------:|
+| 1) Places a tile between two or more permanent businesses |                                                                                                         |
+|                                                           | 2) Informs the user that that is a dead space and allow them to redraw a tile to replace the dead tile. |
+|                                                           | 3) Allow the player to place another tile.                                                              |
 
 ### Player buys a stock
-|                             Current player                            |                       Responses from the system                               |   |
+|                             Current player                            |                       Responses from the system                               |
 |:---------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|
-|                                                                       | Queries if Current player has enough money to buy any stock, If not, end.     |   |
-| 1) Choose a business to buy stocks from and buy up to 3 total stocks. |                                                                               |   |
-|                                                                       | 2) Calculate the price of stock based on the number of tiles in the business. |   |
-|                                                                       | 3) Subtract the price of the stock from current player’s account.             |   |
-|                                                                       | 4) Give the current player a stock of the business.                           |   |
-|                                                                       | 5) If the current player bought less than 3 total stocks go to step 1.        |   |
-
-_Note: If the current player. Does not have enough money to buy ANY shares of ANY company, or 2. Chooses to stop buying stop after buying one or two shares, this use case should terminate._ 
-### Player sells stock when a merge occurs
+|                                                                       | Queries if Current player has enough money to buy any stock, If not, end.     |
+| 1) Choose a business to buy stocks from and buy up to 3 total stocks. |                                                                               |
+|                                                                       | 2) Calculate the price of stock based on the number of tiles in the business. |
+|                                                                       | 3) Subtract the price of the stock from current player’s account.             |
+|                                                                       | 4) Give the current player a stock of the business.                           |
+|                                                                       | 5) If the current player bought less than 3 total stocks go to step 1.        |
 
 ### Player keeps stock when a merge occurs
 |                      Current player                      |                    Responses from the system                            |   
@@ -88,6 +87,11 @@ _Note: If the current player. Does not have enough money to buy ANY shares of AN
 |                                                          | 2) Keep the stocks in the players account and make the stocks worth $0. |   
 
 ### Player exchanges stock when a merge occurs
+|                                          Current player                                         |                           Responses from the system                                   |
+|:-----------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
+| 1) Current player exchanges one or stocks to the new company that is absorbing the smaller one. |                                                                                       |
+|                                                                                                 | 2) Remove the stocks of the defunct company from the current players account.         |
+|                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |
                                         
 ## Use case Diagrams
 

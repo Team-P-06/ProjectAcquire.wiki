@@ -94,7 +94,7 @@ _Note: If the current player. Does not have enough money to buy ANY shares of AN
 
 ### Player exchanges stock when a merge occurs
 |                                          Current player                                         |                           Responses from the system                                   |   |
-|:-----------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|---|
+|:-----------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
 | 1) Current player exchanges one or stocks to the new company that is absorbing the smaller one. |                                                                                       |   |
 |                                                                                                 | 2) Remove the stocks of the defunct company from the current players account.         |   
 |                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |   

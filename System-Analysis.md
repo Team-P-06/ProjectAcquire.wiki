@@ -13,7 +13,10 @@
 |                       | 8) Draw 6 more tiles  |                                                                                          |
 |                       |                       | 9) Save the 6 cards in players 2 “hand”                                                  |
 |                       |                       | 10) Player who drew the lowest number-letter combination starts the game                 |
-
+### Saving a current game
+### Starting a saved game
+### Places a tile and it becomes a dead tile
+### Places a tile next to business with 10 tiles
 ### Places a tile and doesn't create a business
 |  Current player  |    Next player   |                                Responses from the system                               |
 |:----------------:|:----------------:|:--------------------------------------------------------------------------------------:|

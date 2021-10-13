@@ -94,5 +94,5 @@
 |                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |
                                         
 ## Use case Diagrams
-
+![Use case Diagrams](/images/ProjectAquire Use Case.png "Use case Diagrams")
 ## Acceptance Tests

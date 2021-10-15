@@ -29,6 +29,7 @@
 |:--------------------------------------------------:|:-----------:|:---------------------------------------:|
 | 1) Places a tile in between 2 permanent businesses |             |                                         |
 |                                                    |             | 2) The current tile becomes a dead tile |
+
 Definition of dead tile: a tile that doesn’t allow players to buy stocks or merge permanent businesses 
 ### Places a tile next to business with 10 tiles
 |                          Current player                         | Next player |             Responses from the system            |

@@ -14,9 +14,27 @@
 |                       |                       | 9) Save the 6 cards in players 2 “hand”                                                  |
 |                       |                       | 10) Player who drew the lowest number-letter combination starts the game                 |
 ### Saving a current game
+|             Current player             | Next player |                Responses from the system               |
+|:--------------------------------------:|-------------|:------------------------------------------------------:|
+| 1) Presses a save game   event handler |             |                                                        |
+|                                        |             | 2) Save the current game state data to be loaded later |
+|                                        |             | 3) Close the game                                      |
 ### Starting a saved game
+|     Current player    |                     Next player                     |   Responses from the system   |
+|:---------------------:|:---------------------------------------------------:|:-----------------------------:|
+| 1) Start a saved game | 2) Loads into the saved game current player created |                               |
+|                       |                                                     | 3) Saved game state is loaded |
 ### Places a tile and it becomes a dead tile
+|                   Current player                   | Next player |        Responses from the system        |
+|:--------------------------------------------------:|:-----------:|:---------------------------------------:|
+| 1) Places a tile in between 2 permanent businesses |             |                                         |
+|                                                    |             | 2) The current tile becomes a dead tile |
+Definition of dead tile: a tile that doesn’t allow players to buy stocks or merge permanent businesses 
 ### Places a tile next to business with 10 tiles
+|                          Current player                         | Next player |             Responses from the system            |
+|:---------------------------------------------------------------:|-------------|:------------------------------------------------:|
+| 1) Places a tile that would connect to a business with 10 tiles |             |                                                  |
+|                                                                 |             | 2) The business will become a permanent business |
 ### Places a tile and doesn't create a business
 |  Current player  |    Next player   |                                Responses from the system                               |
 |:----------------:|:----------------:|:--------------------------------------------------------------------------------------:|

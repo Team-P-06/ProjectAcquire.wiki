@@ -114,7 +114,13 @@ Definition of dead tile: a tile that doesn’t allow players to buy stocks or me
 | 1) Current player exchanges one or stocks to the new company that is absorbing the smaller one. |                                                                                       |
 |                                                                                                 | 2) Remove the stocks of the defunct company from the current players account.         |
 |                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |
-                                        
+
+### Ending Game
+|                    Current player                    | Next player |                     Responses from the system                    |
+|:----------------------------------------------------:|-------------|:----------------------------------------------------------------:|
+| 1) Announces all chains of hotels on the board are safe |             | 2) Calculates all players net worth And displays winner. Game ends. |
+| 3) Plays and makes a chain of hotels with 41 or more    |             |                                                                  |
+|                                                      |             | 4) Calculates all players net worth And displays winner. Game ends. |                                     
 ## Use case Diagram
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/ProjectAquire%20Use%20case%20-%20Page%201.jpeg)
 

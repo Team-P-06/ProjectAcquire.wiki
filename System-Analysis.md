@@ -116,8 +116,7 @@ Definition of dead tile: a tile that doesn’t allow players to buy stocks or me
 |                                                                                                 | 3) Add and equal amount of stock from the new company to the current players account. |
                                         
 ## Use case Diagram
-
-![Use case Diagram](/images/ProjectAquire_UseCaseDiagram.png "Use case Diagram")
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/ProjectAquire%20Use%20case%20-%20Page%201.jpeg)
 
 ## Acceptance Tests
 ### Starting a new game

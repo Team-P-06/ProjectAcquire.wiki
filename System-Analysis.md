@@ -140,7 +140,9 @@ Definition of dead tile: a tile that doesn’t allow players to buy stocks or me
 | 3)                    | That we know the turn order and it is the initial round | It is the turn of the current player | Current player does initial tile draw and ends turn. Next player becomes current player |
 
 ### Places a tile and doesn’t create a business 
-
+| Places a tile and doesn’t create a business  | Given                             | When                                                       | Then                                                                                    |
+|----------------------------------------------|-----------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| 1)                                           | All companies have been chartered | The player places a tile next to another blank placed tile | Mark the tile as charted and inform the player all companies have been charted already. |
 
 ### Player creates a business on their turn
 | Player creates a business on their turn | Given                                                                     | When                                               | Then                                                    |

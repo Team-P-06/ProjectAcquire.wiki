@@ -24,13 +24,7 @@
 |:---------------------:|:---------------------------------------------------:|:-----------------------------:|
 | 1) Start a saved game | 2) Loads into the saved game current player created |                               |
 |                       |                                                     | 3) Saved game state is loaded |
-### Places a tile and it becomes a dead tile
-|                   Current player                   | Next player |        Responses from the system        |
-|:--------------------------------------------------:|:-----------:|:---------------------------------------:|
-| 1) Places a tile in between 2 permanent businesses |             |                                         |
-|                                                    |             | 2) The current tile becomes a dead tile |
 
-Definition of dead tile: a tile that doesn’t allow players to buy stocks or merge permanent businesses 
 ### Places a tile next to business with 10 tiles
 |                          Current player                         | Next player |             Responses from the system            |
 |:---------------------------------------------------------------:|-------------|:------------------------------------------------:|
@@ -199,10 +193,6 @@ Definition of dead tile: a tile that doesn’t allow players to buy stocks or me
 | 1)                    | Current game state | Current player saves the current game state | Save the current game state                    |
 | 2)                    | Current game state | Current player saves and exits the game     | Save the current game state and close the game |
 
-### Places a tile and it becomes a dead tile
-| Places a tile and it becomes a dead tile | Given                                         | When                                                  | Then                                             |
-|------------------------------------------|-----------------------------------------------|-------------------------------------------------------|--------------------------------------------------|
-| 1)                                       | Current player has an available tile to place | The tile is placed in between 2 permanent businesses  | The tile placed on the board becomes a dead tile |
 
 ### Places a tile next to business with 10 tiles
 | Places a tile next to business with 10 tiles | Given                                               | When                                                                   | Then                          |

@@ -1,4 +1,4 @@
-### Design Patterns
+# Design Patterns
 
-### UI Design
-# Main Screen
+# UI Design
+## Main Screen

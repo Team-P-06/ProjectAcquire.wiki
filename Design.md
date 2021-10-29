@@ -49,3 +49,12 @@
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/SequenceDiagrams/Player%20trades%20a%20stock.png)
 
 ## UI Design
+### Home Screen
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Wireframes/Home%20Screen.jpg)
+### Board (With Available Stocks)
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Wireframes/Board%20Game.jpg)
+### Board (With Available Chains)
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Wireframes/Hotel%20Pop%20Up%20(More%20Chains).jpg)
+### End Screen
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Wireframes/End%20Game.jpg)
+

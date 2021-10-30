@@ -48,6 +48,9 @@
 ### Player trades a stock
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/SequenceDiagrams/Player%20trades%20a%20stock.svg)
 
+## Implementation Class Diagram
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Implementation%20Class%20Diagram.svg)
+
 ## UI Design
 ### Home Screen
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Wireframes/Home%20Screen.jpg)

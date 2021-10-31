@@ -61,3 +61,8 @@
 ### End Screen
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Wireframes/End%20Game.jpg)
 
+## Design Patterns
+Notes:
+The board class needs to be implemented as a singleton so we only have one instance of a board every time. Creating many board instances without a singleton will cause the game to run way to slow and waste of memory considering how big the board is. Updating the board after every turn will be way easier with only one singleton involved.
+An observer pattern will also be used to update our game board consistently. 
+

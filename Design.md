@@ -49,7 +49,7 @@
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/SequenceDiagrams/Player%20trades%20a%20stock.svg)
 
 ## Implementation Class Diagram
-![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Conceptual%20Design%20CS2263%20ProjectAquire%20-%20Conceptial%20design%20wo%20notes.svg)
+![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/Class%20Diagram.png)
 
 ## UI Design
 ### Home Screen

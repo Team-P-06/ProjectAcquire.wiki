@@ -1,4 +1,4 @@
-## Design Patterns
+## Sequence Diagrams
 
 ### Starting a new game
 ![](https://github.com/Team-P-06/ProjectAcquire/blob/main/images/SequenceDiagrams/Starting%20a%20new%20game.svg)
